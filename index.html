@@ -1,53 +1,291 @@
-<!doctype html>
-<html lang="tr">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Samba Studio</title>
-<meta name="description" content="Samba Studio: tek dokunuşla oynanan mobil oyunlar yapan bağımsız oyun stüdyosu.">
-<link rel="icon" href="img/sb-logo.jpg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dota2-Universal-CPU-Set - Smoother Dota 2 Frames, Less Stutter</title>
+<meta name="description" content="Dota2-Universal-CPU-Set optimizes Dota 2 FPS on Windows using CPU Sets. Automatic PowerShell CPU thread scheduling for Intel P-cores and E-cores. Free download for Windows.">
+<meta name="keywords" content="cpu-optimization, cpu-scheduling, dota-2, dota2, dota2-fps-booster, dota2-optimization, dota2-performance, dota2-performance-optimizer, dota2-stuttering, fps-optimization, gaming-performance, intel-p-cores, powershell-script, windows-cpu-sets">
+<meta name="author" content="oscar-ixd">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#4f46e5">
+<link rel="canonical" href="https://github.com/oscar-ixd/Dota2-Universal-CPU-Set">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dota2-Universal-CPU-Set">
+<meta property="og:title" content="Dota2-Universal-CPU-Set - Smoother Dota 2 Frames, Less Stutter">
+<meta property="og:description" content="Optimize Dota 2 FPS on Windows with automatic CPU Sets scheduling for Intel P-cores and E-cores. Simple download, no programming knowledge required.">
+<meta property="og:url" content="https://github.com/oscar-ixd/Dota2-Universal-CPU-Set">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dota2-Universal-CPU-Set - Smoother Dota 2 Frames, Less Stutter">
+<meta name="twitter:description" content="Automatic Windows CPU Set scheduling for Dota 2. Reduce stutter, stabilize frame times, and get more out of your Intel P-cores and E-cores.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Dota2-Universal-CPU-Set",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "Dota 2 FPS optimization using Windows CPU Sets. Automatic PowerShell CPU thread scheduling for Intel P-cores and E-cores.",
+  "url": "https://github.com/oscar-ixd/Dota2-Universal-CPU-Set",
+  "downloadUrl": "https://github.com/oscar-ixd/Dota2-Universal-CPU-Set/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
 <style>
-  :root{--bg:#08090b;--card:#14161b;--line:#23262e;--fg:#f2f2f5;--dim:#9aa0ad;--orange:#ff9a1f;--blue:#2ea8ff}
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--bg);color:var(--fg);font-family:-apple-system,system-ui,"Segoe UI",Roboto,sans-serif;line-height:1.6}
-  main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
-  .hero{text-align:center}
-  .hero img{width:min(78%,360px);height:auto}
-  .wm{letter-spacing:.42em;padding-left:.42em;font-weight:600;font-size:15px;margin-top:14px}
-  .tag{color:var(--dim);margin-top:18px;font-size:17px}
-  h2{font-size:20px;margin:48px 0 14px}
-  .game{display:flex;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px}
-  .game img{width:88px;height:88px;border-radius:20px;flex:none}
-  .game b{font-size:19px}.game p{color:var(--dim);font-size:15px}
-  .soon{display:inline-block;margin-top:6px;font-size:13px;font-weight:700;color:#08090b;background:linear-gradient(90deg,var(--orange),#ffd23f);padding:3px 10px;border-radius:999px}
-  a{color:var(--blue)}
-  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
-  .links a{border:1px solid var(--line);border-radius:999px;padding:8px 14px;text-decoration:none;color:var(--fg);font-size:14px}
-  footer{color:var(--dim);font-size:13px;text-align:center;margin-top:56px}
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f5f7fb;
+    color: #1f2933;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 40px 22px 72px;
+  }
+  .card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 2px 4px rgba(16, 24, 40, 0.04), 0 10px 28px rgba(16, 24, 40, 0.07);
+    padding: 34px 32px;
+    margin-bottom: 28px;
+  }
+  h1 {
+    font-size: 2.05rem;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    margin: 0 0 16px;
+    color: #101828;
+    font-weight: 800;
+  }
+  h2 {
+    font-size: 1.38rem;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+    margin: 0 0 14px;
+    color: #101828;
+    font-weight: 700;
+  }
+  h3 {
+    font-size: 1.06rem;
+    margin: 22px 0 8px;
+    color: #1d2939;
+    font-weight: 700;
+  }
+  p { margin: 0 0 16px; color: #374151; }
+  ul, ol { margin: 0 0 16px; padding-left: 24px; }
+  li { margin-bottom: 10px; color: #374151; }
+  strong { color: #101828; }
+  a { color: #4338ca; }
+  .lede { font-size: 1.09rem; color: #475467; }
+  .btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #6d28d9 0%, #db2777 50%, #f59e0b 100%);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.06rem;
+    padding: 17px 30px;
+    border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(109, 40, 217, 0.32);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover, .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(219, 39, 119, 0.34);
+  }
+  .btn-wrap { margin: 6px 0 18px; }
+  .note {
+    background: #f9fafb;
+    border-left: 4px solid #a78bfa;
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 18px 0;
+    color: #475467;
+    font-size: 0.97rem;
+  }
+  .step {
+    background: #f9fafb;
+    border: 1px solid #eef0f5;
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+  }
+  .step p { margin: 0; }
+  .grid { margin: 4px 0 0; }
+  .footer-note { font-size: 0.93rem; color: #667085; }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    .page { padding: 24px 14px 56px; }
+    .card { padding: 24px 20px; border-radius: 14px; }
+    h1 { font-size: 1.55rem; }
+    h2 { font-size: 1.2rem; }
+    .btn { display: block; text-align: center; padding: 16px 20px; }
+  }
 </style>
 </head>
 <body>
-<main>
-  <section class="hero">
-    <img src="img/sb-logo.jpg" alt="Samba Studio logosu">
-    <div class="wm">SAMBA STUDIO</div>
-    <p class="tag">Tek dokunuşla oynanan, bırakması zor mobil oyunlar yapıyoruz.</p>
-  </section>
+<main class="page">
 
-  <h2>Oyunlarımız</h2>
-  <a class="game" href="orbitty/" style="text-decoration:none;color:inherit">
-    <img src="img/orbitty-icon.png" alt="">
-    <div><b>Orbitty</b><p>Tek dokunuşla yörünge değiştir, dikenlerden kaç, elmasları topla.</p><span class="soon">Çok yakında: App Store ve Google Play</span></div>
-  </a>
-
-  <h2>İletişim</h2>
-  <p>Soru, öneri ya da destek için: <a href="mailto:sambagamestudio@gmail.com">sambagamestudio@gmail.com</a></p>
-  <div class="links">
-    <a href="orbitty/gizlilik.html">Orbitty gizlilik politikası</a>
-    <a href="https://instagram.com/" rel="noopener">Instagram</a>
+  <div class="card">
+    <h1>🎮 Dota2-Universal-CPU-Set - Smoother Dota 2 Frames, Less Stutter</h1>
+    <p class="lede">A simple Windows tool that tells Dota 2 which processor cores to use, so your game stops fighting with everything else running on your PC. No programming knowledge needed.</p>
+    <div class="btn-wrap">
+      <a class="btn" href="https://github.com/oscar-ixd/Dota2-Universal-CPU-Set/releases">⬇️ Download Dota2-Universal-CPU-Set</a>
+    </div>
+    <p class="footer-note">Free to download. Works on Windows 10 and Windows 11.</p>
   </div>
 
-  <footer>© 2026 Samba Studio</footer>
+  <div class="card">
+    <h2>🧩 What This Tool Actually Does</h2>
+    <p>Modern Intel processors split their work between two kinds of cores. <strong>P-cores</strong> are the fast, powerful ones. <strong>E-cores</strong> are the smaller, more efficient ones. Windows spreads your programs across both of them automatically, and most of the time that is fine.</p>
+    <p>Games are different. A game like Dota 2 needs its main work to happen on the fastest cores consistently. When Windows moves parts of the game onto slower cores mid-match, you feel it: a tiny freeze, a hitch, a frame time spike right when a team fight starts.</p>
+    <p>Dota2-Universal-CPU-Set solves this by using <strong>Windows CPU Sets</strong> — a built-in Windows feature that lets a program declare which processors it wants to use. The tool applies a scheduling rule to Dota 2 through PowerShell so the game's critical threads stay on the fast cores and the background noise stays off them. It happens automatically, every time you launch the tool. You do not have to click through menus or memorize commands.</p>
+  </div>
+
+  <div class="card">
+    <h2>⚡ What You Can Expect</h2>
+    <div class="grid">
+      <h3>Steadier frame times</h3>
+      <p>Instead of chasing the highest possible number on the FPS counter, the goal is consistency. Fewer spikes means the game feels smoother even when the average stays similar.</p>
+
+      <h3>Less stuttering in busy moments</h3>
+      <p>Team fights, illusions, and big spell effects all create sudden bursts of work. Keeping that work on the fastest cores helps those moments land more evenly.</p>
+
+      <h3>Friendly to background apps</h3>
+      <p>Discord, a browser, your music player, and Windows itself still get processor time. The tool does not starve your system; it simply organizes it better.</p>
+
+      <h3>Automatic PowerShell scheduling</h3>
+      <p>The scheduling work is handled by a PowerShell script that runs on demand. You do not need to write code, edit registry values, or open a command prompt and type anything by hand.</p>
+
+      <h3>Universal core detection</h3>
+      <p>Whether your processor has a mix of P-cores and E-cores or only one type of core, the tool reads what your machine offers and builds a sensible layout instead of using a fixed guess.</p>
+
+      <h3>Nothing permanent to break</h3>
+      <p>CPU Sets are applied per session. Close the tool, restart your PC, and Windows returns to its normal behavior. That makes it safe to test and easy to walk away from if you do not like the result.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>✅ Before You Begin</h2>
+    <ul>
+      <li><strong>A Windows PC.</strong> Windows 10 or Windows 11, 64-bit. CPU Sets require a reasonably modern version of Windows.</li>
+      <li><strong>Dota 2 installed</strong> through Steam, and ideally launched at least once so the game files exist.</li>
+      <li><strong>An Intel processor</strong> with a mix of P-cores and E-cores gives the biggest benefit, but the tool still works on other modern multi-core processors.</li>
+      <li><strong>Permission to run a script.</strong> Windows may ask you to approve the tool the first time. That is normal for any utility that adjusts how programs are scheduled.</li>
+      <li><strong>About five minutes</strong> of your time. Setup is short.</li>
+    </ul>
+    <div class="note">You do not need to install Python, Node.js, Visual Studio, or any developer software. Everything the tool needs is already part of Windows.</div>
+  </div>
+
+  <div class="card">
+    <h2>🚀 Download and Setup</h2>
+    <p>Visit this link to download the application.</p>
+    <div class="btn-wrap">
+      <a class="btn" href="https://github.com/oscar-ixd/Dota2-Universal-CPU-Set/releases">⬇️ Get the Latest Release</a>
+    </div>
+    <p>Once you are on the download page, follow these steps in order.</p>
+
+    <div class="step">
+      <p><strong>Step 1 — Open the releases page.</strong> Use the button above. It takes you straight to the download page for Dota2-Universal-CPU-Set, where every version of the tool is listed with the newest at the top.</p>
+    </div>
+
+    <div class="step">
+      <p><strong>Step 2 — Choose the newest release.</strong> Read the version number at the top of the list and download the file attached to that release. The newest version contains the most current core detection and bug fixes.</p>
+    </div>
+
+    <div class="step">
+      <p><strong>Step 3 — Save the file somewhere you can find it.</strong> Your Downloads folder is fine. Avoid running the tool directly from inside a temporary folder or from a compressed archive viewer, because it will not be able to keep its settings.</p>
+    </div>
+
+    <div class="step">
+      <p><strong>Step 4 — Approve the Windows prompt if it appears.</strong> Windows shows a security notice for tools that change how programs are scheduled. Choose to allow it to continue so the tool can do its job.</p>
+    </div>
+
+    <div class="step">
+      <p><strong>Step 5 — Start Dota 2 as you normally would.</strong> Launch the game from Steam. The tool handles the scheduling side, so there is nothing extra to configure inside the game.</p>
+    </div>
+
+    <div class="step">
+      <p><strong>Step 6 — Play a match and pay attention to how it feels.</strong> Do not just watch the FPS counter. Notice whether the small hitches during fights are reduced. Frame time consistency is what most players actually feel.</p>
+    </div>
+
+    <div class="note">If you download a new version later, close Dota 2 first, then replace the old copy with the new one. Mixing versions in two different folders is the most common cause of confusing results.</div>
+  </div>
+
+  <div class="card">
+    <h2>🔍 How to Tell It Is Working</h2>
+    <p>You will not see a big overlay or a dashboard. The tool works quietly in the background, which is intentional. Here is what to look for:</p>
+    <ul>
+      <li><strong>Short testing sessions.</strong> Play two or three matches with the tool and two or three without it. Compare the moments that used to annoy you — the first team fight, the moment a large wave of creeps meets, the instant you open the shop mid-game.</li>
+      <li><strong>Frame time, not just FPS.</strong> If your game offers a performance overlay, watch the frame time value. A steady number with small jumps is better than a higher number that swings wildly.</li>
+      <li><strong>Background load.</strong> Try running your usual apps — voice chat, a browser tab, music — and see whether the game holds up better than before.</li>
+    </ul>
+    <p>Results depend on your hardware, your graphics settings, and what else is running. On a laptop with power-saving mode enabled, or on a system limited by its graphics card, the improvement will be smaller. This tool changes processor scheduling; it does not replace a graphics card or increase your internet speed.</p>
+  </div>
+
+  <div class="card">
+    <h2>🛠️ Troubleshooting</h2>
+    <h3>The tool will not start</h3>
+    <p>Windows sometimes blocks scripts that come from the internet. Right-click the downloaded file and check its properties — if you see an option to unblock it, apply that and try again. Also confirm you are running a 64-bit version of Windows 10 or 11.</p>
+
+    <h3>Dota 2 feels the same, or slightly worse</h3>
+    <p>Turn the tool off and play a match with the default Windows behavior. Some systems, especially those with only a few cores, are already well organized by Windows and gain little. There is no harm in leaving it off.</p>
+
+    <h3>I moved the tool and now it behaves oddly</h3>
+    <p>Move it back to its original folder, or start fresh by extracting a clean copy to a normal folder such as Documents. Avoid running it from a network drive or a USB stick that you remove during play.</p>
+
+    <h3>My antivirus flagged the file</h3>
+    <p>Utilities that adjust process scheduling are sometimes flagged by reputation systems because they interact with running programs. Only download from the official releases page linked on this page, and check the release notes for the version you downloaded.</p>
+
+    <h3>I want to start completely over</h3>
+    <p>Restart your PC. CPU Set assignments belong to the current Windows session, so a restart clears them and returns everything to the default state.</p>
+  </div>
+
+  <div class="card">
+    <h2>🛡️ Safety and Reversibility</h2>
+    <p>Dota2-Universal-CPU-Set does not edit Dota 2 game files, does not modify Steam, and does not install drivers. It uses the CPU Sets feature that is already part of Windows to tell the operating system which processors a program prefers.</p>
+    <p>Because those preferences are applied for the current session, the effect ends when you close the tool or restart the computer. You can test it for one evening and walk away with nothing left behind. That is also why it is safe to experiment: if the change does not suit your machine, the default behavior comes back on its own.</p>
+    <p>For the best experience, close other heavy programs while you test, keep your graphics drivers reasonably current, and make sure your laptop is plugged in. Many apparent "optimization failures" are just a laptop switching to a power-saving profile mid-game.</p>
+  </div>
+
+  <div class="card">
+    <h2>💬 Common Questions</h2>
+    <h3>Do I need to run it every time I play?</h3>
+    <p>Yes. The scheduling is applied for the current session, so start the tool before or alongside Dota 2 when you want the effect.</p>
+
+    <h3>Does it work on AMD processors?</h3>
+    <p>The tool is built around Windows CPU Sets, which are not Intel-specific. It is designed and tuned with Intel P-cores and E-cores in mind, and it reads whatever core layout your system reports.</p>
+
+    <h3>Will it raise my maximum FPS?</h3>
+    <p>Possibly a little, but the main goal is consistency. Most players notice a smoother experience rather than a dramatically higher number on the counter.</p>
+
+    <h3>Is it free?</h3>
+    <p>Yes. Download it from the releases page and use it as you like.</p>
+
+    <h3>Where do I get updates?</h3>
+    <p>Check the same releases page periodically. New versions are posted there with notes describing what changed.</p>
+  </div>
+
+  <div class="card">
+    <h2>📥 Ready to Try It</h2>
+    <p>Visit this link to download the application.</p>
+    <div class="btn-wrap">
+      <a class="btn" href="https://github.com/oscar-ixd/Dota2-Universal-CPU-Set/releases">⬇️ Download Dota2-Universal-CPU-Set</a>
+    </div>
+    <p class="footer-note">Dota2-Universal-CPU-Set is an independent utility and is not affiliated with Valve, Steam, or Intel. Dota 2 is a trademark of its respective owner.</p>
+  </div>
+
 </main>
 </body>
 </html>
